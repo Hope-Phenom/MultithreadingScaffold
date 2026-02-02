@@ -8,17 +8,39 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <Copyright>Copyright © 2020 Hope.Phenom</Copyright>
+    <Copyright>Copyright © 2024 Hope.Phenom</Copyright>
     <PackageProjectUrl>https://github.com/ChaoShengze/MultithreadingScaffold</PackageProjectUrl>
     <RepositoryUrl>https://github.com/ChaoShengze/MultithreadingScaffold</RepositoryUrl>
     <RepositoryType>Github</RepositoryType>
-    <PackageReleaseNotes>Multi-threading work scaffolding, used to quickly create multi-threaded work code.
-多线程工作脚手架，用于快速创建多线程工作代码。</PackageReleaseNotes>
+    <PackageReleaseNotes>Version 1.2.0:
+- Fixed critical TTL time calculation bug (now uses Stopwatch instead of DateTime.Now.Second)
+- Fixed Plan Mode deadlock issue with PlanTaskCounter
+- Improved thread synchronization to reduce CPU waste
+- Enhanced exception handling to catch all exceptions
+- Added comprehensive parameter validation
+- Fixed race condition in ThreadCount increment timing
+- Implemented IDisposable for proper resource cleanup
+- Optimized default SleepTime from 100ms to 10ms
+- Optimized memory allocation in GetPlanArr with capacity pre-allocation
+- Added IsRunning property for monitoring scaffold state</PackageReleaseNotes>
     <PackageTags>Multi-threading</PackageTags>
+    <Version>1.2.0</Version>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
     <DocumentationFile>D:\Personal\MultithreadingScaffold\MultithreadingScaffold\MultithreadingScaffold.xml</DocumentationFile>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Properties\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
 
 </Project>
